@@ -1,4 +1,4 @@
-# Hi, I'm Nimra 👋
+# Hi, I'm Nimra 
  
 BSIT student in Karachi, building hands-on skills in DevOps and cloud. I learn by building small projects and documenting them.
  
