@@ -1,4 +1,4 @@
-# Hi, I'm Nimra 👋
+# Hi, I'm Nimra!
 
 I'm a BSIT student in Karachi, graduating in 2027. I'm teaching myself DevOps by building small projects, breaking them, fixing them, and writing down what I learned.
 
